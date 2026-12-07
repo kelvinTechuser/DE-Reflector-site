@@ -58,3 +58,4 @@ footer{background:var(--ink);color:#b8c6ec;padding:2rem 1.2rem;text-align:center
 .lb-view[hidden]{display:none}
 .lb-view img{max-width:100%;max-height:90vh;object-fit:contain;border-radius:var(--r)}
 .lb-close{position:absolute;top:.6rem;right:.8rem;background:#fff;border:0;border-radius:99px;width:40px;height:40px;font-size:1.6rem;cursor:pointer}
+.lb-price{font-weight:700;color:var(--blue)}
