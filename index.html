@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DE-Reflector Fashion | Tailored clothes, made for you</title>
+<meta name="description" content="DE-Reflector Fashion: senator wear, agbada, pencil trousers, two-piece sets and polos. Ready-made or sewn to your measurements.">
+<link rel="icon" href="images/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head><body>
+<header class="nav"><a class="brand" href="#top"><img src="images/logo.jpg" alt="DE-Reflector Fashion logo"></a>
+<nav id="menu"><a href="#shop">Shop</a><a href="#custom">Custom order</a><a href="#reviews">Reviews</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<button class="cartbtn" id="openCart" aria-label="Open cart">Cart <span id="cartCount">0</span></button>
+<button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><i></i><i></i></button></header>
+
+<main id="top">
+<section class="hero">
+<div class="hero-text"><h1>Tailored to Reflect who you are.</h1>
+<p>Senator wear, agbada, pencil trousers, two-piece sets and polos. Buy ready-made or have us sew it to your measurements.</p>
+<div class="row"><a class="btn" href="#shop">Browse the shop</a><a class="btn ghost" href="#custom">Order a custom piece</a></div></div>
+<div class="hero-pics"><img src="images/maroon.jpg" alt="Maroon senator shirt with button placket" fetchpriority="high"><img src="images/cream.jpg" alt="Cream senator with pleated front"><img src="images/sky.jpg" alt="Sky blue senator with pleated pocket"></div>
+</section>
+
+<section id="shop" class="wrap"><h2>Shop</h2><p class="sub">Prices are in naira. Pick a size, add to cart, and send your order on WhatsApp.</p>
+<div class="tools"><div id="filters"></div><input id="search" type="search" placeholder="Search products" aria-label="Search products"></div>
+<div class="grid" id="products"></div></section>
+
+<section id="custom" class="band"><div class="wrap two">
+<div><h2>Custom order</h2><p class="sub">Tell us what you want sewn. We confirm price and delivery date on WhatsApp before we cut any cloth.</p>
+<img class="rounded" src="images/workshop.jpg" alt="Sewing machine and a folded red senator on the cutting table"></div>
+<form id="customForm" class="form">
+<label>Full name<input name="name" required autocomplete="name"></label>
+<label>Garment<select name="garment" required><option>Senator</option><option>Agbada</option><option>Pencil trouser</option><option>2 piece</option><option>Polo</option><option>Other</option></select></label>
+<div class="cols"><label>Fabric<input name="fabric" placeholder="e.g. Cashmere, Atiku"></label><label>Colour<input name="colour" placeholder="e.g. Navy blue"></label></div>
+<div class="cols"><label>Chest (in)<input name="chest" type="number" min="0"></label><label>Waist (in)<input name="waist" type="number" min="0"></label></div>
+<div class="cols"><label>Shoulder (in)<input name="shoulder" type="number" min="0"></label><label>Sleeve (in)<input name="sleeve" type="number" min="0"></label></div>
+<div class="cols"><label>Length (in)<input name="length" type="number" min="0"></label><label>Needed by<input name="date" type="date"></label></div>
+<label>Style notes<textarea name="notes" rows="3" placeholder="Pleats, pocket style, buttons, embroidery..."></textarea></label>
+<p class="hint">You can send a reference photo in the WhatsApp chat after this opens.</p>
+<button class="btn" type="submit">Send custom order on WhatsApp</button></form></div></section>
+
+<section id="reviews" class="wrap"><h2>Customer reviews</h2><p class="sub" id="avg"></p>
+<div class="two top"><div id="reviewList" class="rlist"></div>
+<form id="reviewForm" class="form"><h3>Leave a review</h3>
+<label>Your name<input name="name" required></label>
+<fieldset class="stars"><legend>Rating</legend><div id="starPick"></div></fieldset>
+<label>Your review<textarea name="text" rows="4" required></textarea></label>
+<button class="btn" type="submit">Post review</button>
+<p class="hint">Reviews are saved in this browser only until a server is connected.</p></form></div></section>
+
+<section id="about" class="band"><div class="wrap two">
+<img class="rounded" src="images/orange.jpg" alt="Orange senator with contrast placket stitching">
+<div><h2>About DE-Reflector</h2><p>We are a tailoring house that makes menswear for weddings, church, work and everyday. Every piece is measured, cut and stitched in our own workshop.</p>
+<ol class="steps"><li><b>Choose</b> a ready-made piece or describe your own.</li><li><b>Measure</b> with our form or let us take them in person.</li><li><b>Approve</b> price and date on WhatsApp.</li><li><b>Collect</b> or get it delivered.</li></ol></div></div></section>
+
+<section id="contact" class="wrap"><h2>Contact</h2>
+<div class="two top"><div><p class="sub">Fastest reply is on WhatsApp.</p>
+<p><a class="btn" id="waLink" target="_blank" rel="noopener" href="https://wa.me/2348102366494">Chat on WhatsApp</a></p><p>Phone: <a href="tel:+2348102366494">+234 810 236 6494</a></p></div>
+<form id="contactForm" class="form"><label>Name<input name="name" required></label><label>Message<textarea name="msg" rows="4" required></textarea></label><button class="btn" type="submit">Send message</button></form></div></section>
+</main>
+
+<footer><img src="images/logo.jpg" alt=""><p>&copy; <span id="yr"></span> DE-Reflector Fashion. All rights reserved.</p></footer>
+
+<aside id="drawer" class="drawer" aria-hidden="true"><div class="dhead"><h3>Your cart</h3><button id="closeCart" aria-label="Close cart">&times;</button></div>
+<div id="cartItems"></div>
+<form id="checkout" class="dfoot"><div class="total"><span>Total</span><b id="cartTotal">₦0</b></div>
+<input name="name" placeholder="Your name" required><input name="phone" placeholder="Phone number" required><input name="address" placeholder="Delivery address" required>
+<button class="btn" type="submit">Place order on WhatsApp</button></form></aside>
+<div id="scrim" class="scrim"></div><div id="toast" class="toast" role="status"></div>
+<script src="js/main.js"></script></body></html>
