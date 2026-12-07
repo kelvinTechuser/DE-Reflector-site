@@ -8,7 +8,7 @@ var P=[
 {id:4,n:'Sky Blue Senator',c:'Senator',p:36000,i:'sky.jpg',d:'Slanted pleated pocket.'},
 {id:5,n:'Navy Textured 2 Piece',c:'2 piece',p:55000,i:'navy.jpg',d:'Textured stripe shirt with gold buttons.'},
 {id:6,n:'Printed Polo Shirt',c:'Polo',p:22000,i:'print.jpg',d:'Abstract print, open collar.'},
-{id:7,n:'Black Embroidered Agbada',c:'Agbada',p:85000,i:'agbada.jpg',d:'Three-piece set with gold bead-work, sewn to your size.'},
+{id:7,n:'Black Embroidered Agbada',c:'Agbada',p:90000,i:'agbada.jpg',d:'Three-piece set with gold bead-work, sewn to your size.'},
 {id:8,n:'Teal Trouser',c:'Pencil trouser',p:20000,i:'trouser-teal.jpg',d:'Side pockets, elastic waist.'},
 {id:9,n:'Rust Trouser',c:'Pencil trouser',p:20000,i:'trouser-rust.jpg',d:'Side pockets, elastic waist.'}];
 var SZ=['S','M','L','XL','XXL'];
