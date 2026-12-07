@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="css/style.css">
 </head><body>
 <header class="nav"><a class="brand" href="#top"><img src="images/logo.jpg" alt="DE-Reflector Fashion logo"></a>
-<nav id="menu"><a href="#shop">Shop</a><a href="#custom">Custom order</a><a href="#reviews">Reviews</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<nav id="menu"><a href="#shop">Shop</a><a href="#lookbook">Lookbook</a><a href="#custom">Custom order</a><a href="#reviews">Reviews</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
 <button class="cartbtn" id="openCart" aria-label="Open cart">Cart <span id="cartCount">0</span></button>
 <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><i></i><i></i></button></header>
 
@@ -24,6 +24,51 @@
 <section id="shop" class="wrap"><h2>Shop</h2><p class="sub">Prices are in naira. Pick a size, add to cart, and send your order on WhatsApp.</p>
 <div class="tools"><div id="filters"></div><input id="search" type="search" placeholder="Search products" aria-label="Search products"></div>
 <div class="grid" id="products"></div></section>
+<section id="lookbook" class="wrap"><h2>Lookbook</h2><p class="sub">Browse our recent pieces by category. Tap a photo to enlarge it, then message us on WhatsApp to order.</p>
+<div id="lbFilters" class="lb-filters" role="group" aria-label="Filter lookbook"><button class="on" data-cat="all">All</button><button data-cat="Hoodies">Hoodies</button><button data-cat="Joggers">Joggers</button><button data-cat="Thobes">Thobes</button><button data-cat="Senator & Agbada">Senator & Agbada</button><button data-cat="Tailoring">Tailoring</button></div>
+<div class="lb-grid">
+<figure class="lb-item" data-cat="Hoodies"><img loading="lazy" src="images/lookbook/4.jpg" alt="Hoodies piece"><figcaption>Hoodies</figcaption></figure>
+<figure class="lb-item" data-cat="Hoodies"><img loading="lazy" src="images/lookbook/5.jpg" alt="Hoodies piece"><figcaption>Hoodies</figcaption></figure>
+<figure class="lb-item" data-cat="Hoodies"><img loading="lazy" src="images/lookbook/6.jpg" alt="Hoodies piece"><figcaption>Hoodies</figcaption></figure>
+<figure class="lb-item" data-cat="Hoodies"><img loading="lazy" src="images/lookbook/7.jpg" alt="Hoodies piece"><figcaption>Hoodies</figcaption></figure>
+<figure class="lb-item" data-cat="Hoodies"><img loading="lazy" src="images/lookbook/8.jpg" alt="Hoodies piece"><figcaption>Hoodies</figcaption></figure>
+<figure class="lb-item" data-cat="Hoodies"><img loading="lazy" src="images/lookbook/9.jpg" alt="Hoodies piece"><figcaption>Hoodies</figcaption></figure>
+<figure class="lb-item" data-cat="Hoodies"><img loading="lazy" src="images/lookbook/10.jpg" alt="Hoodies piece"><figcaption>Hoodies</figcaption></figure>
+<figure class="lb-item" data-cat="Joggers"><img loading="lazy" src="images/lookbook/11.jpg" alt="Joggers piece"><figcaption>Joggers</figcaption></figure>
+<figure class="lb-item" data-cat="Joggers"><img loading="lazy" src="images/lookbook/12.jpg" alt="Joggers piece"><figcaption>Joggers</figcaption></figure>
+<figure class="lb-item" data-cat="Joggers"><img loading="lazy" src="images/lookbook/13.jpg" alt="Joggers piece"><figcaption>Joggers</figcaption></figure>
+<figure class="lb-item" data-cat="Joggers"><img loading="lazy" src="images/lookbook/14.jpg" alt="Joggers piece"><figcaption>Joggers</figcaption></figure>
+<figure class="lb-item" data-cat="Joggers"><img loading="lazy" src="images/lookbook/15.jpg" alt="Joggers piece"><figcaption>Joggers</figcaption></figure>
+<figure class="lb-item" data-cat="Joggers"><img loading="lazy" src="images/lookbook/16.jpg" alt="Joggers piece"><figcaption>Joggers</figcaption></figure>
+<figure class="lb-item" data-cat="Joggers"><img loading="lazy" src="images/lookbook/17.jpg" alt="Joggers piece"><figcaption>Joggers</figcaption></figure>
+<figure class="lb-item" data-cat="Joggers"><img loading="lazy" src="images/lookbook/18.jpg" alt="Joggers piece"><figcaption>Joggers</figcaption></figure>
+<figure class="lb-item" data-cat="Joggers"><img loading="lazy" src="images/lookbook/19.jpg" alt="Joggers piece"><figcaption>Joggers</figcaption></figure>
+<figure class="lb-item" data-cat="Joggers"><img loading="lazy" src="images/lookbook/20.jpg" alt="Joggers piece"><figcaption>Joggers</figcaption></figure>
+<figure class="lb-item" data-cat="Thobes"><img loading="lazy" src="images/lookbook/21.jpg" alt="Thobes piece"><figcaption>Thobes</figcaption></figure>
+<figure class="lb-item" data-cat="Thobes"><img loading="lazy" src="images/lookbook/22.jpg" alt="Thobes piece"><figcaption>Thobes</figcaption></figure>
+<figure class="lb-item" data-cat="Thobes"><img loading="lazy" src="images/lookbook/25.jpg" alt="Thobes piece"><figcaption>Thobes</figcaption></figure>
+<figure class="lb-item" data-cat="Thobes"><img loading="lazy" src="images/lookbook/26.jpg" alt="Thobes piece"><figcaption>Thobes</figcaption></figure>
+<figure class="lb-item" data-cat="Thobes"><img loading="lazy" src="images/lookbook/27.jpg" alt="Thobes piece"><figcaption>Thobes</figcaption></figure>
+<figure class="lb-item" data-cat="Thobes"><img loading="lazy" src="images/lookbook/28.jpg" alt="Thobes piece"><figcaption>Thobes</figcaption></figure>
+<figure class="lb-item" data-cat="Thobes"><img loading="lazy" src="images/lookbook/29.jpg" alt="Thobes piece"><figcaption>Thobes</figcaption></figure>
+<figure class="lb-item" data-cat="Senator & Agbada"><img loading="lazy" src="images/lookbook/37.jpg" alt="Senator & Agbada piece"><figcaption>Senator & Agbada</figcaption></figure>
+<figure class="lb-item" data-cat="Senator & Agbada"><img loading="lazy" src="images/lookbook/38.jpg" alt="Senator & Agbada piece"><figcaption>Senator & Agbada</figcaption></figure>
+<figure class="lb-item" data-cat="Senator & Agbada"><img loading="lazy" src="images/lookbook/39.jpg" alt="Senator & Agbada piece"><figcaption>Senator & Agbada</figcaption></figure>
+<figure class="lb-item" data-cat="Senator & Agbada"><img loading="lazy" src="images/lookbook/40.jpg" alt="Senator & Agbada piece"><figcaption>Senator & Agbada</figcaption></figure>
+<figure class="lb-item" data-cat="Senator & Agbada"><img loading="lazy" src="images/lookbook/41.jpg" alt="Senator & Agbada piece"><figcaption>Senator & Agbada</figcaption></figure>
+<figure class="lb-item" data-cat="Senator & Agbada"><img loading="lazy" src="images/lookbook/42.jpg" alt="Senator & Agbada piece"><figcaption>Senator & Agbada</figcaption></figure>
+<figure class="lb-item" data-cat="Senator & Agbada"><img loading="lazy" src="images/lookbook/43.jpg" alt="Senator & Agbada piece"><figcaption>Senator & Agbada</figcaption></figure>
+<figure class="lb-item" data-cat="Senator & Agbada"><img loading="lazy" src="images/lookbook/44.jpg" alt="Senator & Agbada piece"><figcaption>Senator & Agbada</figcaption></figure>
+<figure class="lb-item" data-cat="Tailoring"><img loading="lazy" src="images/lookbook/3.jpg" alt="Tailoring piece"><figcaption>Tailoring</figcaption></figure>
+<figure class="lb-item" data-cat="Tailoring"><img loading="lazy" src="images/lookbook/30.jpg" alt="Tailoring piece"><figcaption>Tailoring</figcaption></figure>
+<figure class="lb-item" data-cat="Tailoring"><img loading="lazy" src="images/lookbook/31.jpg" alt="Tailoring piece"><figcaption>Tailoring</figcaption></figure>
+<figure class="lb-item" data-cat="Tailoring"><img loading="lazy" src="images/lookbook/32.jpg" alt="Tailoring piece"><figcaption>Tailoring</figcaption></figure>
+<figure class="lb-item" data-cat="Tailoring"><img loading="lazy" src="images/lookbook/33.jpg" alt="Tailoring piece"><figcaption>Tailoring</figcaption></figure>
+<figure class="lb-item" data-cat="Tailoring"><img loading="lazy" src="images/lookbook/34.jpg" alt="Tailoring piece"><figcaption>Tailoring</figcaption></figure>
+<figure class="lb-item" data-cat="Tailoring"><img loading="lazy" src="images/lookbook/35.jpg" alt="Tailoring piece"><figcaption>Tailoring</figcaption></figure>
+<figure class="lb-item" data-cat="Tailoring"><img loading="lazy" src="images/lookbook/36.jpg" alt="Tailoring piece"><figcaption>Tailoring</figcaption></figure>
+</div></section>
+<div id="lbView" class="lb-view" hidden><button id="lbClose" class="lb-close" aria-label="Close">&times;</button><img id="lbImg" alt=""></div>
 
 <section id="custom" class="band"><div class="wrap two">
 <div><h2>Custom order</h2><p class="sub">Tell us what you want sewn. We confirm price and delivery date on WhatsApp before we cut any cloth.</p>
@@ -67,4 +112,4 @@
 <input name="name" placeholder="Your name" required><input name="phone" placeholder="Phone number" required><input name="address" placeholder="Delivery address" required>
 <button class="btn" type="submit">Place order on WhatsApp</button></form></aside>
 <div id="scrim" class="scrim"></div><div id="toast" class="toast" role="status"></div>
-<script src="js/main.js"></script></body></html>
+<script src="js/main.js"></script><script src="js/lookbook.js"></script></body></html>
