@@ -11,6 +11,44 @@ var P=[
 {id:7,n:'Black Embroidered Agbada',c:'Agbada',p:90000,i:'agbada.jpg',d:'Three-piece set with gold bead-work, sewn to your size.'},
 {id:8,n:'Teal Trouser',c:'Pencil trouser',p:20000,i:'trouser-teal.jpg',d:'Side pockets, elastic waist.'},
 {id:9,n:'Rust Trouser',c:'Pencil trouser',p:20000,i:'trouser-rust.jpg',d:'Side pockets, elastic waist.'}];
+var L=[
+{id:104,n:'Navy & Green Hoodie',c:'Hoodies',p:30000,i:'lookbook/4.jpg',d:'Lookbook piece.'},
+{id:105,n:'Navy Hoodie',c:'Hoodies',p:30000,i:'lookbook/5.jpg',d:'Lookbook piece.'},
+{id:106,n:'Brown Hoodie',c:'Hoodies',p:30000,i:'lookbook/6.jpg',d:'Lookbook piece.'},
+{id:107,n:'Beige Hoodie',c:'Hoodies',p:30000,i:'lookbook/7.jpg',d:'Lookbook piece.'},
+{id:108,n:'Rust Hoodie',c:'Hoodies',p:30000,i:'lookbook/8.jpg',d:'Lookbook piece.'},
+{id:109,n:'White Hoodie',c:'Hoodies',p:30000,i:'lookbook/9.jpg',d:'Lookbook piece.'},
+{id:110,n:'Black Hoodie',c:'Hoodies',p:30000,i:'lookbook/10.jpg',d:'Lookbook piece.'},
+{id:111,n:'Multi-Colour Joggers',c:'Joggers',p:30000,i:'lookbook/11.jpg',d:'Lookbook piece.'},
+{id:112,n:'Grey Joggers',c:'Joggers',p:30000,i:'lookbook/12.jpg',d:'Lookbook piece.'},
+{id:113,n:'Sand Joggers',c:'Joggers',p:30000,i:'lookbook/13.jpg',d:'Lookbook piece.'},
+{id:114,n:'Charcoal Cargo Joggers',c:'Joggers',p:30000,i:'lookbook/14.jpg',d:'Lookbook piece.'},
+{id:115,n:'Black Joggers',c:'Joggers',p:30000,i:'lookbook/15.jpg',d:'Lookbook piece.'},
+{id:116,n:'Olive Joggers',c:'Joggers',p:30000,i:'lookbook/16.jpg',d:'Lookbook piece.'},
+{id:117,n:'Grey Wide Joggers',c:'Joggers',p:30000,i:'lookbook/17.jpg',d:'Lookbook piece.'},
+{id:118,n:'White Snap Joggers',c:'Joggers',p:30000,i:'lookbook/18.jpg',d:'Lookbook piece.'},
+{id:119,n:'Light Grey Wide Joggers',c:'Joggers',p:30000,i:'lookbook/19.jpg',d:'Lookbook piece.'},
+{id:120,n:'Black Striped Joggers',c:'Joggers',p:30000,i:'lookbook/20.jpg',d:'Lookbook piece.'},
+{id:121,n:'Green Thobe',c:'Thobes',p:80000,i:'lookbook/21.jpg',d:'Lookbook piece.'},
+{id:122,n:'Grey Thobe',c:'Thobes',p:80000,i:'lookbook/22.jpg',d:'Lookbook piece.'},
+{id:125,n:'White Thobe',c:'Thobes',p:80000,i:'lookbook/25.jpg',d:'Lookbook piece.'},
+{id:126,n:'Charcoal Thobe',c:'Thobes',p:80000,i:'lookbook/26.jpg',d:'Lookbook piece.'},
+{id:127,n:'Brown Thobe',c:'Thobes',p:80000,i:'lookbook/27.jpg',d:'Lookbook piece.'},
+{id:128,n:'White Button Thobe',c:'Thobes',p:80000,i:'lookbook/28.jpg',d:'Lookbook piece.'},
+{id:129,n:'Black Thobe',c:'Thobes',p:80000,i:'lookbook/29.jpg',d:'Lookbook piece.'},
+{id:139,n:'Royal Blue Agbada',c:'Senator & Agbada',p:90000,i:'lookbook/39.jpg',d:'Lookbook piece.'},
+{id:140,n:'Navy Agbada',c:'Senator & Agbada',p:90000,i:'lookbook/40.jpg',d:'Lookbook piece.'},
+{id:142,n:'White Agbada',c:'Senator & Agbada',p:90000,i:'lookbook/42.jpg',d:'Lookbook piece.'},
+{id:143,n:'Mint Green Agbada',c:'Senator & Agbada',p:90000,i:'lookbook/43.jpg',d:'Lookbook piece.'},
+{id:144,n:'Cream Agbada',c:'Senator & Agbada',p:90000,i:'lookbook/44.jpg',d:'Lookbook piece.'},
+{id:103,n:'Cream Senator',c:'Tailoring',p:35000,i:'lookbook/3.jpg',d:'Lookbook piece.'},
+{id:130,n:'Beige Pleated Senator',c:'Tailoring',p:35000,i:'lookbook/30.jpg',d:'Lookbook piece.'},
+{id:131,n:'Maroon Senator',c:'Tailoring',p:35000,i:'lookbook/31.jpg',d:'Lookbook piece.'},
+{id:132,n:'Royal Blue Senator',c:'Tailoring',p:35000,i:'lookbook/32.jpg',d:'Lookbook piece.'},
+{id:133,n:'Red Senator',c:'Tailoring',p:35000,i:'lookbook/33.jpg',d:'Lookbook piece.'},
+{id:134,n:'Brown Senator',c:'Tailoring',p:35000,i:'lookbook/34.jpg',d:'Lookbook piece.'},
+{id:135,n:'Purple Senator',c:'Tailoring',p:35000,i:'lookbook/35.jpg',d:'Lookbook piece.'},
+{id:136,n:'White Embroidered Senator',c:'Tailoring',p:35000,i:'lookbook/36.jpg',d:'Lookbook piece.'}];
 var SZ=['S','M','L','XL','XXL'];
 var $=function(s){return document.querySelector(s)};
 var N=function(n){return '₦'+n.toLocaleString('en-NG')};
@@ -37,7 +75,7 @@ $('#products').addEventListener('click',function(e){var id=e.target.dataset.add;
 
 /* Cart */
 var cart=load('de_cart',[]);
-function find(id){return P.filter(function(x){return x.id===id})[0]}
+function find(id){return P.concat(L).filter(function(x){return x.id===id})[0]}
 function total(){return cart.reduce(function(t,c){return t+find(c.id).p*c.q},0)}
 function renderCart(){
  $('#cartCount').textContent=cart.reduce(function(t,c){return t+c.q},0);
@@ -47,6 +85,8 @@ function renderCart(){
 $('#cartItems').addEventListener('click',function(e){var d=e.target.dataset;
  cart.forEach(function(c){if(d.p===c.k)c.q++;if(d.m===c.k)c.q--});
  cart=cart.filter(function(c){return c.q>0&&d.r!==c.k});save('de_cart',cart);renderCart()});
+function addToCart(id,size){var k=id+'-'+size,f=cart.filter(function(c){return c.k===k})[0];if(f)f.q++;else cart.push({k:k,id:+id,s:size,q:1});save('de_cart',cart);renderCart();toast('Added to cart')}
+var lbg=$('.lb-grid');if(lbg)lbg.addEventListener('click',function(e){var id=e.target.dataset.add;if(!id)return;addToCart(id,e.target.parentNode.querySelector('select').value)});
 function drawer(o){$('#drawer').classList.toggle('on',o);$('#scrim').classList.toggle('on',o);$('#drawer').setAttribute('aria-hidden',!o)}
 $('#openCart').onclick=function(){drawer(true)};$('#closeCart').onclick=$('#scrim').onclick=function(){drawer(false)};
 document.addEventListener('keydown',function(e){if(e.key==='Escape')drawer(false)});

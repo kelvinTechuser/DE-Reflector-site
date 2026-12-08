@@ -17,7 +17,8 @@
   var close = document.getElementById('lbClose');
   if (!view || !big) return;
   items.forEach(function (it) {
-    it.addEventListener('click', function () {
+    it.addEventListener('click', function (e) {
+      if (e.target.closest('.lb-add')) return;
       big.src = it.querySelector('img').getAttribute('src');
       view.hidden = false;
       close.focus();

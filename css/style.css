@@ -64,3 +64,8 @@ footer{background:var(--ink);color:#b8c6ec;padding:2rem 1.2rem;text-align:center
 .stars-preview{display:inline-flex;align-items:center;gap:.6rem;color:var(--mute);text-decoration:none;font-weight:500;margin-bottom:1rem}
 .stars-preview .star{color:#f5a623;letter-spacing:2px;font-size:1.15rem}
 .stars-preview:hover span:last-child{text-decoration:underline}
+/* Lookbook cart row */
+.lb-add{display:flex;gap:.5rem;padding:.6rem .7rem .8rem;flex-wrap:wrap;align-items:center}
+.lb-add select{width:auto;padding:.45rem .6rem}
+.lb-add .btn{padding:.45rem 1rem;font-size:.92rem}
+.lb-add .hint{margin:0}
