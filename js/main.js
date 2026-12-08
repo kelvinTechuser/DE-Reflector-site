@@ -69,6 +69,7 @@ var revs=load('de_reviews',seed),rate=0;
 function stars(n){return '★★★★★'.slice(0,n)+'☆☆☆☆☆'.slice(0,5-n)}
 function renderRev(){var a=revs.reduce(function(t,r){return t+r.r},0)/(revs.length||1);
  $('#avg').textContent=revs.length+' review'+(revs.length>1?'s':'')+', average '+a.toFixed(1)+' out of 5';
+var sp=$('#starsPreview');if(sp)sp.innerHTML='<span class="star" aria-hidden="true">'+stars(Math.round(a))+'</span><span>'+a.toFixed(1)+' out of 5 &middot; '+revs.length+' review'+(revs.length>1?'s':'')+'</span>';
  $('#reviewList').innerHTML=revs.map(function(r){return '<div class="rev"><span class="star" aria-label="'+r.r+' out of 5">'+stars(r.r)+'</span><b>'+esc(r.n)+'</b><p>'+esc(r.t)+'</p><small>'+esc(r.d)+'</small></div>'}).join('')}
 function pickStars(){$('#starPick').innerHTML=[1,2,3,4,5].map(function(i){return '<button type="button" class="'+(i<=rate?'on':'')+'" data-s="'+i+'" aria-label="'+i+' star'+(i>1?'s':'')+'">★</button>'}).join('')}
 $('#starPick').addEventListener('click',function(e){if(e.target.dataset.s){rate=+e.target.dataset.s;pickStars()}});
